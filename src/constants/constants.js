@@ -1,1 +1,1 @@
-export const server = "http://localhost:8080/api/wa";
+export const server = "https://whatsapp-server-0jrj.onrender.com/api/wa";
