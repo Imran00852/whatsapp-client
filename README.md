@@ -1,12 +1,94 @@
-# React + Vite
+# 📱 WhatsApp Web Clone – Full Stack Developer Evaluation Task
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a fully functional **WhatsApp Web-like interface** built as part of the **Full Stack Developer Evaluation Task**. The app mimics WhatsApp's UI and supports message rendering, status updates, and simulated message sending using MongoDB and a webhook payload processor.
 
-Currently, two official plugins are available:
+### 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔗 [Click here to view the deployed application](https://whatsapp-client-jade.vercel.app)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Repositories
+
+- **Client (Frontend – React + MUI):**  
+  🔗 [https://github.com/Imran00852/whatsapp-client](https://github.com/Imran00852/whatsapp-client)
+
+- **Server (Backend – Node.js + Express + MongoDB):**  
+  🔗 [https://github.com/Imran00852/whatsapp-server](https://github.com/Imran00852/whatsapp-server)
+
+---
+
+## ✅ Features
+
+### 🔄 Webhook Payload Processor
+
+- Reads `.json` files from the `/payloads` directory.
+- Parses incoming messages and status updates.
+- Inserts messages into MongoDB (`processed_messages` collection).
+- Updates message status: `sent`, `delivered`, or `read`.
+
+### 💬 WhatsApp Web UI
+
+- Real-time chat UI with WhatsApp-like styling using Material UI.
+- Sidebar displays recent chats grouped by `wa_id`.
+- Message bubbles show timestamps and ✅ status ticks (like WhatsApp).
+- Smart “last seen” logic based on last incoming user message.
+- Message scroll view with auto-scroll to bottom on new messages.
+
+### 📝 Send Message (Simulation)
+
+- Input box for typing a message.
+- On send, message appears instantly in chat UI.
+- Saved to MongoDB with current timestamp and `sent` status.
+
+---
+
+## 💡 Tech Stack
+
+| Layer      | Technology                       |
+| ---------- | -------------------------------- |
+| Frontend   | React.js, Material UI, Moment.js |
+| Backend    | Node.js, Express.js              |
+| Database   | MongoDB                          |
+| Deployment | Vercel (Client), Render (API)    |
+
+---
+
+## ⚙️ Setup Instructions
+
+### 🔧 Backend
+
+```bash
+git clone https://github.com/Imran00852/whatsapp-server
+cd whatsapp-server
+npm install
+
+# Create a .env file with the following
+MONGO_URI=your_mongo_connection_string
+
+# Start the server
+node index.js
+```
+
+### 💻 Frontend
+
+```bash
+git clone https://github.com/Imran00852/whatsapp-client
+cd whatsapp-client
+npm install
+npm run dev  # or npm start
+```
+
+---
+
+## 🙋‍♂️ Author
+
+**Imran Bhat**  
+🔗 [LinkedIn](https://www.linkedin.com/in/imran00852)  
+📧 [Email](mailto:bhatimran9797@gmail.com)
+
+---
+
+## 🏁 Status
+
+✅ **Assignment Completed**
